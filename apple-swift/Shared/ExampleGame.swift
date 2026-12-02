@@ -67,10 +67,13 @@ enum ExampleGame {
                 report("error \(code) recoverable=\(recoverable): \(message)")
             case .gameLog(let entry):
                 report("game log: \(entry)")
+            case .console:
+                // The game's console lines, which both views hand on since v0.9.20;
+                // the example has nothing to do with them.
+                break
             #if os(iOS)
-            // Only the iOS view has these (WebKit's content process restarting, the
-            // game's console); the example has nothing to do for either.
-            case .restarted, .console:
+            // Only the iOS view has this (WebKit's content process restarting).
+            case .restarted:
                 break
             #endif
             }
