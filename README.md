@@ -17,7 +17,8 @@ Supported platforms:
 
 Game content lives in [`games/`](games/), one directory per game. A game
 directory holds `game.js` (entry point) and `game.json`. Every host example
-runs the same content by name.
+runs `demo`; the Android, Linux and Windows ones also take another game by name.
+`wx-adapter-demo` runs on Android only (see its [README](games/wx-adapter-demo/README.md)).
 
 ## Runtime version
 

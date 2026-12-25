@@ -46,6 +46,8 @@ jobs:
 
       - name: Resolve runtime
         id: resolve
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set +e
           bash scripts/resolve-migo-artifact.sh android-aar android-java/libs/migo.aar
@@ -96,6 +98,7 @@ jobs:
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
           GALLIUM_DRIVER: llvmpipe
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           xvfb-run -a --server-args="-screen 0 720x1280x24" \
             bash linux-cmake/run.sh demo 8 2>&1 | tee /tmp/linux-example.log
