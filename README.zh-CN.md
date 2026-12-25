@@ -15,7 +15,9 @@
 | [`apple-swift/`](apple-swift/) | iOS 与 macOS,经 `MigoGameView` 使用 Swift |
 
 游戏内容位于 [`games/`](games/),每个游戏一个目录。一个游戏目录包含
-`game.js`(入口文件)和 `game.json`。所有宿主示例按名称运行同一份内容。
+`game.js`(入口文件)和 `game.json`。所有宿主示例都运行 `demo`;Android、Linux 与
+Windows 示例还可以按名称运行其他游戏。`wx-adapter-demo` 只能在 Android 上运行(见其
+[README](games/wx-adapter-demo/README.md))。
 
 ## 运行时版本
 
